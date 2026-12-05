@@ -74,7 +74,7 @@ end
 
 group :test do
   gem "shoulda-matchers", "~> 8.0"
-  gem "webmock", "~> 3.41"
+  gem "webmock", "~> 4.0"
 end
 
 # Readable main-text extraction for Extraction::StaticFetch
