@@ -43,7 +43,7 @@ gem "image_processing", "~> 2.2"
 gem "sidekiq", "~> 8.1"
 
 # HTTP client for Llm::Client (no provider SDKs)
-gem "faraday", "~> 2.0"
+gem "faraday", "~> 2.16"
 
 # Vector columns and nearest-neighbor queries for pgvector
 gem "neighbor"
